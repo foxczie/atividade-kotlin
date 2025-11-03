@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/pearl"
+    android:background="@color/white"
     android:padding="24dp"
     android:gravity="center_horizontal"
     tools:context=".MainActivity">
@@ -15,10 +15,10 @@
         android:layout_width="150dp"
         android:layout_height="wrap_content"
         android:text="Cadastrar"
-        android:textColor="@color/pearl"
+        android:textColor="@color/white"
         android:textStyle="bold"
         android:textSize="18sp"
-        android:backgroundTint="@color/marigold"
+        android:backgroundTint="@color/contact_card_background"
         android:padding="9dp"
         android:layout_marginBottom="24dp"/>
 

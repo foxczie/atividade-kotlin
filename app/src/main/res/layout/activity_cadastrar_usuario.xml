@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
-    android:background="@color/pearl"
+    android:background="@color/black"
     tools:context=".CadastrarUsuario">
 
     <LinearLayout
@@ -24,7 +24,7 @@
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/editNome"
                 android:layout_width="match_parent"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:layout_height="wrap_content"
                 android:inputType="textPersonName"/>
         </com.google.android.material.textfield.TextInputLayout>
@@ -40,7 +40,7 @@
                 android:id="@+id/editSobrenome"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:inputType="textPersonName"/>
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -57,7 +57,7 @@
                 android:layout_height="wrap_content"
                 android:inputType="number"
                 android:maxLength="3"
-                android:background="@color/marigold"/>
+                android:background="@color/contact_card_background"/>
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.textfield.TextInputLayout
@@ -71,7 +71,7 @@
                 android:id="@+id/editCelular"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:inputType="phone"
                 android:maxLength="15"/>
         </com.google.android.material.textfield.TextInputLayout>
@@ -82,10 +82,10 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:layout_marginBottom="32dp"
-            android:backgroundTint="@color/marigold"
+            android:backgroundTint="@color/contact_card_background"
             android:padding="8dp"
             android:text="Cadastrar"
-            android:textColor="@color/pearl"
+            android:textColor="@color/white"
             android:textSize="18sp"
             android:textStyle="bold" />
     </LinearLayout>

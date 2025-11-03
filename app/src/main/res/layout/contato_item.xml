@@ -2,6 +2,7 @@
 <androidx.cardview.widget.CardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="12dp"
@@ -9,7 +10,7 @@
     card_view:cardElevation="6dp">
 
     <LinearLayout
-        android:background="@color/police_blue"
+        android:background="@color/contact_card_background"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
@@ -19,10 +20,10 @@
             android:id="@+id/txtNome"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Marcos"
+            tools:text="Marcos"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="@color/pearl"
+            android:textColor="@color/white"
             android:layout_gravity="center_horizontal"
             android:paddingBottom="4dp"/>
 
@@ -30,9 +31,9 @@
             android:id="@+id/txtSobrenome"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Duarte Gomes"
+            tools:text="Duarte Gomes"
             android:textSize="18sp"
-            android:textColor="@color/pearl"
+            android:textColor="@color/white"
             android:layout_gravity="center_horizontal"
             android:paddingBottom="4dp"/>
 
@@ -40,9 +41,9 @@
             android:id="@+id/txtIdade"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="25 anos"
+            tools:text="25 anos"
             android:textSize="16sp"
-            android:textColor="@color/pearl"
+            android:textColor="@color/white"
             android:layout_gravity="center_horizontal"
             android:paddingBottom="4dp"/>
 
@@ -50,9 +51,9 @@
             android:id="@+id/txtCelular"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="(21) 11515-60515"
+            tools:text="(21) 11515-60515"
             android:textSize="16sp"
-            android:textColor="@color/pearl"
+            android:textColor="@color/white"
             android:layout_gravity="center_horizontal"
             android:paddingBottom="12dp"/>
 
@@ -69,7 +70,8 @@
                 android:src="@drawable/ic_atualizar"
                 android:padding="6dp"
                 android:layout_marginEnd="12dp"
-                android:background="?attr/selectableItemBackgroundBorderless"/>
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/atualizar_contato" />
 
             <ImageView
                 android:id="@+id/btDeletar"
@@ -77,7 +79,8 @@
                 android:layout_height="32dp"
                 android:src="@drawable/ic_deletar"
                 android:padding="6dp"
-                android:background="?attr/selectableItemBackgroundBorderless"/>
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/deletar_contato" />
         </LinearLayout>
 
     </LinearLayout>

@@ -7,11 +7,5 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="purple">#673AB7</color>
-    <color name="dark_gray">#DEDEDE</color>
-    <color name="pearl">#EBDDC5</color>
-    <color name="buff">#F3D58D</color>
-    <color name="marigold">#E59D2C</color>
-    <color name="police_blue">#2E4365</color>
-    <color name="citrine">#8A3B08</color>
+    <color name="contact_card_background">#890404</color>
 </resources>

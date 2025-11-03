@@ -3,7 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/pearl"
+    android:background="@color/black"
     android:fillViewport="true"
     tools:context=".AtualizarUsuario">
 
@@ -24,7 +24,7 @@
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/editNome"
                 android:layout_width="match_parent"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:layout_height="wrap_content"
                 android:inputType="textPersonName" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -40,7 +40,7 @@
                 android:id="@+id/editSobrenome"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:inputType="textPersonName" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -55,7 +55,7 @@
                 android:id="@+id/editIdade"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:inputType="number"
                 android:maxLength="3" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -71,7 +71,7 @@
                 android:id="@+id/editCelular"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/marigold"
+                android:background="@color/contact_card_background"
                 android:inputType="phone"
                 android:maxLength="15" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -82,10 +82,10 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:layout_marginBottom="32dp"
-            android:backgroundTint="@color/marigold"
+            android:backgroundTint="@color/contact_card_background"
             android:padding="9dp"
             android:text="Atualizar"
-            android:textColor="@color/pearl"
+            android:textColor="@color/white"
             android:textSize="18sp"
             android:textStyle="bold" />
 

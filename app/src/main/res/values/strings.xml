@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Agenda de Contatos</string>
+    <string name="atualizar_contato">Atualizar contato</string>
+    <string name="deletar_contato">Deletar contato</string>
 </resources>
